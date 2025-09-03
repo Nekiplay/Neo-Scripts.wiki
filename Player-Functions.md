@@ -250,3 +250,37 @@ local x = lookEndPosition.x -- Number
 local y = lookEndPosition.y -- Number
 local z = lookEndPosition.z -- Number
 ```
+
+### `raycast(number)`
+Returns raycast result from eye.
+
+**Parameters:**
+- `number` - Raycast distances from eyes.
+
+**Returns:**
+### Global
+- (table) Result of raycast.
+### If block
+- (table) (type, x, y, z) Result of raycast.
+### If entity
+- (table) (type, entityData) Result of raycast.
+
+
+
+**Example Usage:**
+```lua
+-- Example code showing how to use the function
+local raycastResult = player.raycast(4.5)
+if raycastResult == nil then
+   print("MISS")
+else
+   local resultType = raycastResult.type
+   if resultType == "block" then
+      local x = raycastResult.x -- Number
+      local y = raycastResult.y -- Number
+      local z = raycastResult.z -- Number
+   elseif resultType == "entity" then
+      local entityData = raycastResult.data
+   end
+end
+```
