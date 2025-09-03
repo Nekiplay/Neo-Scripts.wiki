@@ -1,7 +1,5 @@
 # ItemData
 
-is_empty (boolean)
-
 count (number)
 
 max_count (number)
