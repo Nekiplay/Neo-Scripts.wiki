@@ -268,7 +268,7 @@ Returns raycast result from eye.
 
 **If entity**
 
-- (table) (type, entityData) Result of raycast.
+- (table) (type, [entityData](https://github.com/Nekiplay/Hypixel-Cry/wiki/DataTypes#entitydata)) Result of raycast.
 
 **Example Usage:**
 ```lua
