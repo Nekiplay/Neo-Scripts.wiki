@@ -61,3 +61,21 @@ is_sprinting (boolean)
 age (number)
 
 distance_to_player (number)
+
+# BlockData
+
+id (number)
+
+name (string)
+
+hardness (number)
+
+blast_resistance (number)
+
+is_solid (boolean)
+
+is_liquid (boolean)
+
+has_collision (boolean)
+
+is_air (boolean)
