@@ -157,3 +157,61 @@ Returns the player is on skyblock.
 -- Example code showing how to use the function
 local isOnSkyBlock = player.isOnSkyBlock()
 ```
+
+### `getEyePosition()`
+Returns player eye position.
+
+**Returns:**
+- (table) eye position (x, y, z).
+
+**Example Usage:**
+```lua
+-- Example code showing how to use the function
+local eyePostion = player.getEyePosition()
+local x = eyePostion.x
+local y = eyePostion.y
+local z = eyePostion.z
+```
+
+### `getLookEndPos(distance)`
+Returns player eye end position.
+
+**Parameters:**
+- `distance` (number) - Distance from the player's view.
+
+**Returns:**
+- (table) eye end position (x, y, z).
+
+**Example Usage:**
+```lua
+-- Example code showing how to use the function
+local lookEndPosition = player.getLookEndPos(5.0)
+local x = lookEndPosition.x
+local y = lookEndPosition.y
+local z = lookEndPosition.z
+```
+
+### `getLookEndPos(table)`
+Returns player eye end position.
+
+**Parameters:**
+- `table` (x, y, z) - Table with end point coordinates.
+
+**Returns:**
+- (table) eye end position (x, y, z).
+
+**Example Usage:**
+```lua
+-- Example code showing how to use the function
+
+local look = {
+   x = 1,
+   y = 1,
+   z = 1
+}
+
+local lookEndPosition = player.getLookEndPos(look)
+local x = lookEndPosition.x
+local y = lookEndPosition.y
+local z = lookEndPosition.z
+```
