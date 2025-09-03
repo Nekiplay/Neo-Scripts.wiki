@@ -203,7 +203,6 @@ Returns player eye end position.
 **Example Usage:**
 ```lua
 -- Example code showing how to use the function
-
 local look = {
    x = 1,
    y = 1,
