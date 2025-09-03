@@ -1,3 +1,23 @@
+# ItemData
+
+is_empty (boolean)
+
+count (number)
+
+max_count (number)
+
+name (string)
+
+skyblock_id (string)
+
+is_damageable (boolean)
+is_stackable (boolean)
+is_enchantable (boolean)
+
+damage (number (optional if is_damageable))
+max_damage (number (optional if is_damageable))
+
+
 # EntityData
 
 id (string)
