@@ -62,6 +62,18 @@ age (number)
 
 distance_to_player (number)
 
+main_hand ([ItemData](https://github.com/Nekiplay/Hypixel-Cry/wiki/DataTypes#itemdata))
+
+off_hand ([ItemData](https://github.com/Nekiplay/Hypixel-Cry/wiki/DataTypes#itemdata))
+
+head ([ItemData](https://github.com/Nekiplay/Hypixel-Cry/wiki/DataTypes#itemdata))
+
+chest ([ItemData](https://github.com/Nekiplay/Hypixel-Cry/wiki/DataTypes#itemdata))
+
+legs ([ItemData](https://github.com/Nekiplay/Hypixel-Cry/wiki/DataTypes#itemdata))
+
+feet ([ItemData](https://github.com/Nekiplay/Hypixel-Cry/wiki/DataTypes#itemdata))
+
 # BlockData
 
 id (number)
