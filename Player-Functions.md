@@ -61,6 +61,19 @@ Returns the player health.
 local health = player.getHealth()
 ```
 
+
+### `getMana()`
+Returns the player mana.
+
+**Returns:**
+- (number) Player mana.
+
+**Example Usage:**
+```lua
+-- Example code showing how to use the function
+local mana = player.getMana()
+```
+
 ### `getDefence()`
 Returns the player defence.
 
@@ -71,4 +84,28 @@ Returns the player defence.
 ```lua
 -- Example code showing how to use the function
 local defence = player.getDefence()
+```
+
+### `getSpeed()`
+Returns the player speed.
+
+**Returns:**
+- (number) Player speed.
+
+**Example Usage:**
+```lua
+-- Example code showing how to use the function
+local speed = player.getSpeed()
+```
+
+### `getCold()`
+Returns the player cold in glacite tunnels.
+
+**Returns:**
+- (number) Player cold.
+
+**Example Usage:**
+```lua
+-- Example code showing how to use the function
+local cold = player.getCold()
 ```
