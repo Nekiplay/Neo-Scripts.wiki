@@ -109,3 +109,51 @@ Returns the player cold in glacite tunnels.
 -- Example code showing how to use the function
 local cold = player.getCold()
 ```
+
+### `isSneaking()`
+Returns the player is sneaking.
+
+**Returns:**
+- (boolean) is player sneaking.
+
+**Example Usage:**
+```lua
+-- Example code showing how to use the function
+local isSneaking = player.isSneaking()
+```
+
+### `isSprinting()`
+Returns the player is sprinting.
+
+**Returns:**
+- (boolean) is player sprinting.
+
+**Example Usage:**
+```lua
+-- Example code showing how to use the function
+local isSprinting = player.isSprinting()
+```
+
+### `isOnGround()`
+Returns the player is on ground.
+
+**Returns:**
+- (boolean) is player on ground.
+
+**Example Usage:**
+```lua
+-- Example code showing how to use the function
+local isOnGround = player.isOnGround()
+```
+
+### `isOnSkyBlock()`
+Returns the player is on skyblock.
+
+**Returns:**
+- (boolean) is player on skyblock.
+
+**Example Usage:**
+```lua
+-- Example code showing how to use the function
+local isOnSkyBlock = player.isOnSkyBlock()
+```
