@@ -22,7 +22,7 @@ Send message to server.
 player.sendMessage("Hypixel Cry - All see this")
 ```
 
-### `sendCommand(command)`
+### `sendCommand(text)`
 Send command to server.
 
 **Returns:**
@@ -209,7 +209,7 @@ local y = eyePostion.y
 local z = eyePostion.z
 ```
 
-### `getLookEndPos(distance)`
+### `getLookEndPos(number)`
 Returns player eye end position.
 
 **Parameters:**
