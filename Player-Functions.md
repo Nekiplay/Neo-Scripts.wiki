@@ -21,7 +21,7 @@ Returns the player position.
 -- Example code showing how to use the function
 local pos = player.getPos()
 local x = pos.x
-local y = pos.z
+local y = pos.y
 local z = pos.z
 ```
 
