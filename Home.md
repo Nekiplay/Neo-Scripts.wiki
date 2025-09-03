@@ -1,4 +1,5 @@
 Welcome to the Hypixel Cry LuaAPI wiki!
+
 Currently wiki only for default branch
 
 # Globals
