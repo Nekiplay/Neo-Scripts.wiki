@@ -1,3 +1,39 @@
+### `addMessage(text)`
+Add message to chat.
+
+**Returns:**
+- (boolean) Return (true) if successfully.
+
+**Example Usage:**
+```lua
+-- Example code showing how to use the function
+player.addMessage("Hypixel Cry - Only me see this")
+```
+
+### `sendMessage(text)`
+Send message to server.
+
+**Returns:**
+- (boolean) Return (true) if successfully.
+
+**Example Usage:**
+```lua
+-- Example code showing how to use the function
+player.sendMessage("Hypixel Cry - All see this")
+```
+
+### `sendCommand(command)`
+Send command to server.
+
+**Returns:**
+- (boolean) Return (true) if successfully.
+
+**Example Usage:**
+```lua
+-- Example code showing how to use the function
+player.sendCommand("warp hub")
+```
+
 ### `getName()`
 Returns the player name.
 
