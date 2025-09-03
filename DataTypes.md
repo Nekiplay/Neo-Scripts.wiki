@@ -88,6 +88,4 @@ is_solid (boolean)
 
 is_liquid (boolean)
 
-has_collision (boolean)
-
 is_air (boolean)
