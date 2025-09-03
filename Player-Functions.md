@@ -56,9 +56,9 @@ Returns the player position.
 ```lua
 -- Example code showing how to use the function
 local pos = player.getPos()
-local x = pos.x
-local y = pos.y
-local z = pos.z
+local x = pos.x -- Number
+local y = pos.y -- Number
+local z = pos.z -- Number
 ```
 
 ### `getLocation()`
@@ -204,9 +204,9 @@ Returns player eye position.
 ```lua
 -- Example code showing how to use the function
 local eyePostion = player.getEyePosition()
-local x = eyePostion.x
-local y = eyePostion.y
-local z = eyePostion.z
+local x = eyePostion.x -- Number
+local y = eyePostion.y -- Number
+local z = eyePostion.z -- Number
 ```
 
 ### `getLookEndPos(number)`
@@ -222,9 +222,9 @@ Returns player eye end position.
 ```lua
 -- Example code showing how to use the function
 local lookEndPosition = player.getLookEndPos(5.0)
-local x = lookEndPosition.x
-local y = lookEndPosition.y
-local z = lookEndPosition.z
+local x = lookEndPosition.x -- Number
+local y = lookEndPosition.y -- Number
+local z = lookEndPosition.z -- Number
 ```
 
 ### `getLookEndPos(table)`
@@ -246,7 +246,7 @@ local look = {
 }
 
 local lookEndPosition = player.getLookEndPos(look)
-local x = lookEndPosition.x
-local y = lookEndPosition.y
-local z = lookEndPosition.z
+local x = lookEndPosition.x -- Number
+local y = lookEndPosition.y -- Number
+local z = lookEndPosition.z -- Number
 ```
