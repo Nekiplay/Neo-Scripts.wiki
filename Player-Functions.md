@@ -258,14 +258,17 @@ Returns raycast result from eye.
 - `number` - Raycast distances from eyes.
 
 **Returns:**
+
 **Global**
 - (table) Result of raycast.
+
 **If block**
+
 - (table) (type, x, y, z) Result of raycast.
+
 **If entity**
+
 - (table) (type, entityData) Result of raycast.
-
-
 
 **Example Usage:**
 ```lua
