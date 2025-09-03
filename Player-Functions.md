@@ -3,7 +3,7 @@
 [Returns the player's purse.]
 
 **Returns:**
-- (int) Player purse.
+- (double) Player purse.
 
 **Example Usage:**
 ```lua
