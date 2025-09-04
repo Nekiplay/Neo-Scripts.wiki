@@ -9,10 +9,13 @@ name (string)
 skyblock_id (string)
 
 is_damageable (boolean)
+
 is_stackable (boolean)
+
 is_enchantable (boolean)
 
 damage (number (optional if is_damageable))
+
 max_damage (number (optional if is_damageable))
 
 
