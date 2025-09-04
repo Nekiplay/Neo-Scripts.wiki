@@ -29,3 +29,25 @@ Sets the block to the desired coordinates.
 -- Example code showing how to use the function
 world.setBlock(1, 1, 1, 1) -- Set stone to 1, 1, 1
 ```
+
+### `getEntities()`
+Returns a list of entities.
+
+**Returns:**
+- ([list of entitites](https://github.com/Nekiplay/Hypixel-Cry/wiki/DataTypes#entitydata)) Return table (list) of entities
+
+**Example Usage:**
+```lua
+-- Example code showing how to use the function
+local entities = world.getEntities()
+
+for index, entity in ipairs(entities) do
+    if entity ~= nil then
+        local entityName = entity.name
+        local entityId = entity.id
+        
+        print(string.format("Entity %d: %s", 
+              index, entityName))
+    end
+end
+```
