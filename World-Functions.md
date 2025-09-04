@@ -14,3 +14,18 @@ Gets information about a block by coordinates.
 -- Example code showing how to use the function
 local blockInfo = world.getBlock(1, 1, 1)
 ```
+
+### `setBlock(x, y, z, id)`
+Sets the block to the desired coordinates.
+
+**Parameters:**
+- `x` (number) - X cordinate.
+- `y` (number) - Y cordinate.
+- `z` (number) - Z cordinate.
+- `id` (number) - Raw block id.
+
+**Example Usage:**
+```lua
+-- Example code showing how to use the function
+world.setBlock(1, 1, 1, 1) -- Set stone to 1, 1, 1
+```
