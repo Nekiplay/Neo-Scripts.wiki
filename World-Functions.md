@@ -51,3 +51,21 @@ for index, entity in ipairs(entities) do
     end
 end
 ```
+
+### `getRotation(x, y, z)`
+Get yaw and pitch for 3d cordinates.
+
+**Parameters:**
+- `x` (number) - X cordinate.
+- `y` (number) - Y cordinate.
+- `z` (number) - Z cordinate.
+
+**Returns:**
+- (table) Return table (yaw, pitch)
+
+**Example Usage:**
+```lua
+-- Example code showing how to use the function
+local rotation = world.getRotation(1, 1, 1)
+player.setRotation(rotation.yaw, rotation.pitch)
+```
