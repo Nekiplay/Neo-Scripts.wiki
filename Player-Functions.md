@@ -46,6 +46,34 @@ Returns the player name.
 local name = player.getName()
 ```
 
+### `getRotation()`
+Returns the player rotation.
+
+**Returns:**
+- (table) - Position table (yaw, pitch)
+
+**Example Usage:**
+```lua
+-- Example code showing how to use the function
+local rotation = player.getRotation()
+local yaw = rotation.yaw -- Number
+local pitch = rotation.pitch -- Number
+```
+
+### `setRotation(yaw, pitch)`
+Returns the player rotation.
+
+**Parameters:**
+- `yaw` (number) - Player yaw.
+- `pitch` (number) - Player yaw.
+
+**Example Usage:**
+```lua
+-- Example code showing how to use the function
+player.setRotation(90, 90)
+```
+
+
 ### `getPos()`
 Returns the player position.
 
