@@ -12,5 +12,5 @@ Gets information about a block by coordinates.
 **Example Usage:**
 ```lua
 -- Example code showing how to use the function
-let blockInfo = world.getBlock("1, 1, 1")
+local blockInfo = world.getBlock("1, 1, 1")
 ```
