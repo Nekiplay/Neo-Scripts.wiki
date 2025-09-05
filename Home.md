@@ -9,11 +9,29 @@ Currently wiki only for default branch
 # registerClientTick
 Registers a tick handler
 
+**Parameters:**
+- `function` (function).
+
 **Example Usage:**
 ```lua
 -- Example code showing how to use the function
 local tick = 0
 registerClientTick(function()
+    tick = tick + 1
+end)
+```
+
+# registerWorldRenderer
+Registers a world renderer handler
+
+**Parameters:**
+- `function` (function (WorldRendererObject)).
+
+**Example Usage:**
+```lua
+-- Example code showing how to use the function
+local tick = 0
+registerWorldRenderer(function()
     tick = tick + 1
 end)
 ```
