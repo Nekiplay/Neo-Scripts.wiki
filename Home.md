@@ -32,9 +32,7 @@ Registers a world renderer handler
 -- Example code showing how to use the function
 registerWorldRenderer(function(context)
     local filled = {
-        x = 0,
-        y = 0,
-        z = 0,
+        x = 0, y = 0, z = 0,
         red = 255, green = 0, blue = 0, alpha = 140,
         through_walls = false
     }
