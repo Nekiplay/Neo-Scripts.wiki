@@ -25,7 +25,7 @@ end)
 Registers a world renderer handler
 
 **Parameters:**
-- `function` (function (WorldRendererObject)).
+- `function` (function ([WorldRendererObject](https://github.com/Nekiplay/Hypixel-Cry/wiki/World-Renderer-Object))).
 
 **Example Usage:**
 ```lua
