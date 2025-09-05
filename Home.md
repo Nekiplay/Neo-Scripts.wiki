@@ -30,8 +30,14 @@ Registers a world renderer handler
 **Example Usage:**
 ```lua
 -- Example code showing how to use the function
-local tick = 0
-registerWorldRenderer(function()
-    tick = tick + 1
+registerWorldRenderer(function(context)
+    local filled = {
+        x = 0,
+        y = 0,
+        z = 0,
+        red = 255, green = 0, blue = 0, alpha = 140,
+        through_walls = false
+    }
+    context.renderFilled(filled)
 end)
 ```
