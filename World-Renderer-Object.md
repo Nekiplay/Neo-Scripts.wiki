@@ -20,7 +20,7 @@ registerWorldRenderer(function(context)
 end)
 ```
 
-### `renderLine(object)`
+### `renderLinesFromPoints(object)`
 Draws a 3D line.
 
 **Parameters:**
