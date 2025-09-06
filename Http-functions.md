@@ -60,7 +60,7 @@ Registers a tick handler
 ```lua
 -- Example code showing how to use the function
 local headers = {["User-Agent"] = "LuaJ-HTTP-Client/1.0"}
-http.get_async_with_headers("http://ip-api.com/json/88.88.88.88", headers, function(response, error)
+http.get_async_with_headers("http://ip-api.com/json/88.88.88.88", headers):then(function(response, error)
     if error then
         print("Error:", error)
     else
