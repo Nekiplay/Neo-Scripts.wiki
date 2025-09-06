@@ -6,7 +6,6 @@ Currently wiki only for default branch
 - [player](https://github.com/Nekiplay/Hypixel-Cry/wiki/Player-Functions)
 - [world](https://github.com/Nekiplay/Hypixel-Cry/wiki/World-Functions)
 
-# Libs
 - [http](https://github.com/Nekiplay/Hypixel-Cry/wiki/Http-functions)
 
 # registerClientTick(function)
