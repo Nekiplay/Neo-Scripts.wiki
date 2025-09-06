@@ -71,7 +71,7 @@ end)
 Draws a 3D line from cursor.
 
 **Parameters:**
-- `object` (table (red, green, blue, points))
+- `object` (table (x, y, z, line_width, red, green, blue))
 
 **Returns:**
 - (boolean) Return true if successfully
