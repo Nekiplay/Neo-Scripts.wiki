@@ -1,3 +1,6 @@
+# Variables
+- [input](https://github.com/Nekiplay/Hypixel-Cry/wiki/Input-Functions)
+
 ### `addMessage(text)`
 Add message to chat.
 
