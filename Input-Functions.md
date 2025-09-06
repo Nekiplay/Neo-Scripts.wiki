@@ -1,3 +1,18 @@
+### `setSelectedSlot(slot)`
+
+**Parameters:**
+- `slot` (number) (0-8 range).
+
+**Returns:**
+- (boolean) Return (true) if successfully.
+
+**Example Usage:**
+```lua
+-- Example code showing how to use the function
+local status = player.input.setSelectedSlot(0)
+```
+
+
 ### `setPressedSprinting(enable)`
 
 **Parameters:**
