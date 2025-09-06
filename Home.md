@@ -6,7 +6,7 @@ Currently wiki only for default branch
 - [player](https://github.com/Nekiplay/Hypixel-Cry/wiki/Player-Functions)
 - [world](https://github.com/Nekiplay/Hypixel-Cry/wiki/World-Functions)
 
-# registerClientTick
+# registerClientTick(function)
 Registers a tick handler
 
 **Parameters:**
@@ -21,7 +21,7 @@ registerClientTick(function()
 end)
 ```
 
-# registerWorldRenderer
+# registerWorldRenderer(function(context))
 Registers a world renderer handler
 
 **Parameters:**
