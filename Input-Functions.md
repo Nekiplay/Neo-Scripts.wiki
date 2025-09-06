@@ -12,6 +12,17 @@
 local status = player.input.setSelectedSlot(0)
 ```
 
+### `getSelectedSlot()`
+
+**Returns:**
+- (number) Range 0-8.
+
+**Example Usage:**
+```lua
+-- Example code showing how to use the function
+local slot = player.input.getSelectedSlot()
+```
+
 
 ### `setPressedSprinting(enable)`
 
