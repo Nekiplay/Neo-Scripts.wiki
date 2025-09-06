@@ -66,3 +66,25 @@ registerWorldRenderer(function(context)
     context.renderLinesFromPoints(line)
 end)
 ```
+
+### `renderLineFromCursor(object)`
+Draws a 3D line from cursor.
+
+**Parameters:**
+- `object` (table (red, green, blue, points))
+
+**Returns:**
+- (boolean) Return true if successfully
+
+**Example Usage:**
+```lua
+-- Example code showing how to use the function
+registerWorldRenderer(function(context)
+    local line = {
+        x = 0, y = 0, z = 0,
+        red = 255, green = 0, blue = 0, alpha = 140,
+        line_width = 1
+    }
+    context.renderLineFromCursor(line)
+end)
+```
