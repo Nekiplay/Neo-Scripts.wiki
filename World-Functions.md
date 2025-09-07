@@ -51,6 +51,28 @@ Sets the block to the desired coordinates.
 world.setBlock(1, 1, 1, 1) -- Set stone to 1, 1, 1
 ```
 
+### `setBlock(table)`
+Sets the block to the desired coordinates.
+
+**Parameters:**
+- `table` (table) - Table of cordinates and block id.
+
+**Returns:**
+- (boolean) Return true if successful
+
+**Example Usage:**
+```lua
+-- Example code showing how to use the function
+local blockData = {
+    x = 0,
+    y = 0,
+    z = 0,
+    id = 1,
+}
+
+world.setBlock(blockData)
+```
+
 ### `getEntities()`
 Returns a list of entities.
 
