@@ -15,6 +15,27 @@ Gets information about a block by coordinates.
 local blockInfo = world.getBlock(1, 1, 1)
 ```
 
+### `getBlock(table)`
+Gets information about a block by coordinates.
+
+**Parameters:**
+- `table` (table) - Table of cordinates.
+
+**Returns:**
+- ([BlockData](https://github.com/Nekiplay/Hypixel-Cry/wiki/DataTypes#blockdata)) Return block information
+
+**Example Usage:**
+```lua
+-- Example code showing how to use the function
+local blockPos = {
+    x = 0,
+    y = 0,
+    z = 0,
+}
+
+local blockInfo = world.getBlock(blockPos)
+```
+
 ### `setBlock(x, y, z, id)`
 Sets the block to the desired coordinates.
 
